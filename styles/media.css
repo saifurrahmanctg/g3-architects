@@ -1,0 +1,42 @@
+@media screen and (max-width: 576px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+  .nav-links ul {
+    padding: 0;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+  .hero h1 {
+    font-size: 48px;
+  }
+  .quick-list {
+    grid-template-columns: 1fr;
+  }
+  .quick-text {
+    text-align: center;
+  }
+  .features-container {
+    grid-template-columns: 1fr;
+    padding: 0 10px;
+  }
+  .experience-badge {
+    display: none;
+  }
+  .facts-title {
+    padding-left: 10px;
+  }
+  .facts-card-container {
+    grid-template-columns: repeat(2, 1fr);
+    margin: 24px 10px;
+    gap: 32px;
+  }
+  .sponsors-logo {
+    padding: 0 60px;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+  }
+}
